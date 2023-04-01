@@ -23,11 +23,6 @@ class Program
 
 class NothingScene : Scene
 {
-    public NothingScene()
-    {
-        this.AddSprite(new Image());
-    }
-
     public override void WindowQuit()
     {
         Framework.Stop();
